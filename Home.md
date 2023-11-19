@@ -130,6 +130,21 @@ Request Identity
 
 ![image](https://github.com/sabu4947/Experiment-11---Analyzing-various-Wi-Fi-Traffic-and-performing-wardriving/assets/54542719/158bc598-ad42-4e94-8151-86a32279e988)
 
+In WPA2-Enterprise and WPA3-Enterprise, the authentication process often involves an EAP method such as EAP-TLS (Transport Layer Security), EAP-PEAP (Protected Extensible Authentication Protocol), or EAP-TTLS (Tunneled Transport Layer Security). During this process, the client device may initiate a request for identity information as part of the authentication exchange.
+
+Response identity
+
+![image](https://github.com/sabu4947/Experiment-11---Analyzing-various-Wi-Fi-Traffic-and-performing-wardriving/assets/54542719/242645fa-d3c8-4430-a0fe-4370221b4143)
+
+we are getting the response for the requested identiy
+
+The main difference between WPA2-Personal and WPA2-Enterprise is the credentials that are used.
+
+**Perform wardriving using Wigile (Mobile application) and record your observations on various technical and sensitive details related to Wi-Fi which are available public.**
+
+![image](https://github.com/sabu4947/Experiment-11---Analyzing-various-Wi-Fi-Traffic-and-performing-wardriving/assets/54542719/81390237-6cd2-46b7-a3a5-85287612840b)
+
+
 
 
 
