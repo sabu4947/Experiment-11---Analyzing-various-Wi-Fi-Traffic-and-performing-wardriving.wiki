@@ -122,6 +122,15 @@ Acknowledgement
 
 ![image](https://github.com/sabu4947/Experiment-11---Analyzing-various-Wi-Fi-Traffic-and-performing-wardriving/assets/54542719/ca8e3452-e5ab-460b-a551-717350278749)
 
+Authentication
+
+![image](https://github.com/sabu4947/Experiment-11---Analyzing-various-Wi-Fi-Traffic-and-performing-wardriving/assets/54542719/cd722e7f-e651-4544-92e2-e0579b15818d)
+
+Request Identity
+
+![image](https://github.com/sabu4947/Experiment-11---Analyzing-various-Wi-Fi-Traffic-and-performing-wardriving/assets/54542719/158bc598-ad42-4e94-8151-86a32279e988)
+
+
 
 
 
